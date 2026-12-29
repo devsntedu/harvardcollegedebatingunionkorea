@@ -407,7 +407,7 @@ export const ko: Record<string, string> = {
   "Video under the words": "글 아래에 동영상",
   "Words only": "글만",
   "Logo above the title": "제목 위 로고",
-  "Show the SNT and Harvard logos above the title": "제목 위에 SNT와 하버드 로고 표시",
+  "Show the Harvard logo above the title": "제목 위에 하버드 로고 표시",
   "First speech bubble": "첫 번째 말풍선",
   "Second speech bubble": "두 번째 말풍선",
   "Leave empty to hide it.": "비워 두면 보이지 않습니다.",

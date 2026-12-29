@@ -128,7 +128,7 @@ function Hero(p: Props, k: Kit) {
   if (p.style === "cover") {
     return (
       <div className="hv-hero">
-        {/* With logos, the top of the photo always shows, so they stay on its light sky. */}
+        {/* With the logo, the top of the photo always shows, so it stays on its light sky. */}
         {p.image && <Image src={p.image.src} alt="" fill sizes="100vw" preload style={{ objectPosition: p.logos ? `${p.image.focus.split(" ")[0]} 0%` : p.image.focus }} />}
         <div className="wrap">
           {p.logos && <PartnerLogos />}

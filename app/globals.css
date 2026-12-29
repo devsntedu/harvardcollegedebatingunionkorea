@@ -211,7 +211,10 @@ html:has(.viewer[open]){overflow:hidden}
 .foot{padding:48px 0;background:var(--night);color:#c4d1e8}
 .foot .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:20px 32px}
 /* Harvard crimson. The header's darker red almost disappears on the dark footer. */
-.foot .brand{color:#a51c30;font-size:19px;font-weight:700;letter-spacing:-.02em;text-decoration:none}
+.foot-names{display:flex;flex-wrap:wrap;align-items:center;font-size:19px;font-weight:700;letter-spacing:-.02em}
+.foot .brand{color:#a51c30;font-size:inherit;text-decoration:none}
+.foot-partner{color:#ec7a42}
+.foot-partner::before{content:"|" / "";margin:0 12px;color:#c4d1e8;font-weight:400;opacity:.5}
 .foot nav{display:flex;flex-wrap:wrap;gap:8px 28px;min-width:0}
 .foot nav a{min-width:0;padding:6px 0;font-size:15.5px;overflow-wrap:anywhere;text-decoration:none}
 .foot nav a:hover{color:#fff;text-decoration:underline}
@@ -252,6 +255,10 @@ html:has(.viewer[open]){overflow:hidden}
   .foot{padding-bottom:120px}
   .foot nav{gap:0 28px}
   .foot nav a{padding:10px 0}
+}
+@media (max-width:640px){
+  .foot-names{flex-direction:column;align-items:flex-start;gap:4px}
+  .foot-partner::before{content:none}
 }
 @media (max-width:600px){
   body{font-size:16px}

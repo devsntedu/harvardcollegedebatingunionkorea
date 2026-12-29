@@ -6,7 +6,10 @@ export default function Footer({ items }: { items: { href: string; label: string
   return (
     <footer className="foot">
       <div className="wrap">
-        <Link className="brand" href={routes.home}>Harvard College Debating Union</Link>
+        <div className="foot-names">
+          <Link className="brand" href={routes.home}>Harvard College Debating Union</Link>
+          <span className="foot-partner">Korean Regional Partner SNT</span>
+        </div>
         <nav aria-label="More links">
           {items.map((item, i) =>
             item.href.startsWith("/") ? (

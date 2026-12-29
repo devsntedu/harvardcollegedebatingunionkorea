@@ -17,7 +17,7 @@ export default function LoginPage() {
         <div className="hv-hero">
           <Image src="/assets/harvard/home/harvard-campus.jpg" alt="" fill sizes="50vw" preload />
           <div className="wrap">
-            <PartnerLogos />
+            <PartnerLogos snt />
             <div className="adm-gate-title">Harvard College Debating Union <em>South Korea</em></div>
           </div>
         </div>

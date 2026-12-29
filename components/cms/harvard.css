@@ -26,11 +26,13 @@
 .hv-partners{padding:clamp(64px,9vw,120px) 0}
 .hv-partners .wrap{display:grid;grid-template-columns:auto 1fr;gap:clamp(32px,6vw,88px);align-items:center}
 .hv-logos{display:flex;align-items:center;gap:28px}
-.hv-logos img{width:130px;min-width:0}
+.hv-logos img{--w:130px;width:var(--w);min-width:0}
+/* The Harvard logo file has empty space on its left; this lines the shield up with the text below. */
+.hv-logos img[src*="hcdu-logo"]:first-child{margin-left:calc(var(--w) * -.137)}
 /* The logos sit at the top of the photo, over the sky, and the words stay at the bottom. */
 .hv-hero .wrap:has(.hv-logos){display:flex;flex-direction:column;align-items:flex-start;align-self:stretch;padding-top:clamp(12px,2vw,24px)}
-.hv-hero .hv-logos{margin:0 0 auto -8px;padding-bottom:40px;animation:rise .9s var(--ease) both}
-.hv-hero .hv-logos img{width:clamp(110px,12vw,160px)}
+.hv-hero .hv-logos{margin:0 0 auto;padding-bottom:40px;animation:rise .9s var(--ease) both}
+.hv-hero .hv-logos img{--w:clamp(110px,12vw,160px)}
 .hv-partners p{color:var(--ink);font-size:clamp(19px,2.1vw,26px);line-height:1.55}
 
 .hv-statements{display:grid;gap:clamp(64px,9vw,120px);padding-bottom:clamp(80px,11vw,150px)}

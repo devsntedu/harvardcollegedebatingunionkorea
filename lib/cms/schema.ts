@@ -86,7 +86,7 @@ export const blockTypes: Record<string, BlockType> = {
     fields: [
       choose("style", "Style", [["cover", "Photo behind the words"], ["split", "Photo beside the words"], ["video", "Video under the words"], ["title", "Words only"]]),
       image("image", "Photo", { when: ["style", ["cover", "split"]] }),
-      toggle("logos", "Show the SNT and Harvard logos above the title", { d: true, when: ["style", ["cover"]] }),
+      toggle("logos", "Show the Harvard logo above the title", { d: true, when: ["style", ["cover"]] }),
       image("logo", "Logo above the title", { when: ["style", ["title"]] }),
       video("video", "Video", { when: ["style", ["video"]] }),
       line("kicker", "Small line above the title"),

@@ -58,7 +58,6 @@ const harvard: PageDoc = {
     })]),
     section([b("logos", {
       images: [
-        { image: { src: "/assets/logo/word-orange.png", alt: "SNT", w: 1280, h: 652 } },
         { image: { src: "/assets/harvard/logo/hcdu-logo.png", alt: "Harvard College Debating Union", w: 708, h: 434 } },
       ],
       html: `<p>${hvAbout}</p>`,
@@ -229,7 +228,7 @@ export const seeds: Seed[] = [
     items: [item("Korea Nationals", "page:nationals"), item("Tournament Guide", "page:guide"), item("Gallery and Archives", "page:gallery"), item("HWCSI", "page:hwcsi")],
     cta: item("Register Now", "page:register"),
     footer: [
-      item("info@harvardcollegedebatingunionkorea.com", links.harvardEmail), item("@hcdu_korea_nationals", links.harvardInstagram),
+      item("☎ 디베이트: 02-508-0583", "tel:025080583"), item("@hcdu_korea_nationals", links.harvardInstagram),
       item("SNT Main Website", links.sntEdu), item("Privacy Notice (개인정보 처리방침)", `/${hv}/privacy`),
     ],
   } },
