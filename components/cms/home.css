@@ -1,0 +1,124 @@
+/* Blocks that came from the SNT Debate home page: photo hero, picture links, numbers, coaches and the closing card. */
+.h-head{max-width:800px}
+.h-head .lead{margin-top:18px}
+.h-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--navy);font-weight:650;text-decoration:none}
+.h-link::after{content:"";width:8px;height:8px;border:solid currentColor;border-width:2px 2px 0 0;transform:rotate(45deg);transition:transform .3s var(--ease)}
+.h-link:hover::after{transform:translateX(4px) rotate(45deg)}
+
+/* Hero */
+.h-hero .wrap{display:grid;grid-template-columns:1fr 1.12fr;gap:clamp(32px,5vw,72px);align-items:center;padding:clamp(48px,9vh,104px) 0 clamp(56px,9vh,104px)}
+.h-hero h1{font-size:clamp(38px,4.9vw,68px);line-height:1.16}
+.h-hero h1 em{display:block}
+.h-hero-copy>p{max-width:29em;margin-top:22px;font-size:clamp(17px,1.5vw,20px)}
+.h-hero .actions{justify-content:flex-start;margin-top:32px}
+.h-hero-photo{position:relative}
+.h-hero-photo img{width:100%;border-radius:32px;box-shadow:0 30px 60px -24px rgba(2,40,96,.38)}
+.h-bubble{position:absolute;padding:13px 20px;border-radius:20px;font-size:clamp(15px,1.4vw,19px);font-weight:650;line-height:1.3;letter-spacing:-.01em;white-space:nowrap;box-shadow:0 14px 30px -10px rgba(2,40,96,.35)}
+.h-bubble-a{left:-18px;top:-20px;border-bottom-left-radius:4px;background:#fff;color:var(--navy)}
+.h-bubble-b{right:-14px;bottom:-22px;border-bottom-right-radius:4px;background:var(--orange-deep);color:#fff}
+.h-hero h1,.h-hero-copy>p,.h-hero .actions,.h-hero-photo img{animation:rise .9s var(--ease) both}
+.h-hero-copy>p{animation-delay:.08s}.h-hero .actions{animation-delay:.16s}.h-hero-photo img{animation-delay:.1s}
+.h-bubble{animation:pop .55s var(--ease) both}
+.h-bubble-a{transform-origin:0 100%;animation-delay:.8s}
+.h-bubble-b{transform-origin:100% 100%;animation-delay:1.35s}
+@keyframes pop{from{opacity:0;transform:scale(.6)}}
+
+/* Proof */
+.h-proof dl{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,4vw,56px);padding:36px 0 clamp(56px,7vw,96px);border-top:1px solid var(--line)}
+.h-proof div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.h-proof dd{color:var(--orange);font-size:clamp(46px,5.4vw,74px);font-weight:780;line-height:1.05;letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+.h-proof dt{max-width:17em;text-wrap:balance;margin-top:8px;color:var(--ink);font-size:17px;line-height:1.5}
+
+/* Curriculum */
+.h-cur-head{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,5vw,72px);align-items:end}
+.h-cur-head p{font-size:18px}
+.h-cur .h-link{margin-top:10px}
+.h-cur ol{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(5,auto);grid-auto-flow:column;column-gap:clamp(24px,5vw,72px);margin-top:56px}
+.h-cur li{display:grid;grid-template-columns:56px 1fr;align-items:baseline;padding:20px 0;border-top:1px solid var(--line)}
+.h-cur li>span{color:var(--orange-deep);font-size:30px;font-weight:740;line-height:1;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.h-cur h3{font-size:20px;letter-spacing:-.02em}
+.h-cur li p{margin-top:2px;font-size:16px;line-height:1.5}
+
+/* Program doors */
+.doors{display:flex;gap:16px;min-height:600px;margin-top:44px}
+.door{position:relative;display:flex;flex:1 1 0;align-items:flex-end;overflow:hidden;border-radius:32px;background:var(--night);color:#fff;text-decoration:none;transition:flex-grow .7s var(--ease)}
+.door video,.door>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.door::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(5,16,40,.92) 8%,rgba(5,16,40,.62) 38%,rgba(5,16,40,0) 70%)}
+/* The photo fills only the top of the card, so the title never covers the students or their banner */
+.door-harvard{background:#3a0c05}
+.door-harvard>img{height:62%!important;object-position:50% 84%}
+.door-harvard::after{background:linear-gradient(to top,#3a0c05 38%,rgba(58,12,5,0) 52%)}
+.door-copy{position:relative;z-index:1;padding:clamp(26px,3.4vw,44px)}
+.door h3{max-width:14em;color:#fff;font-size:clamp(26px,2.8vw,38px);font-weight:740;line-height:1.18}
+.door p{margin-top:10px;font-size:18px;line-height:1.5}
+.door .door-date{margin-top:2px;font-size:16px;color:#e6e9f2}
+.door-go{display:inline-flex;align-items:center;min-height:46px;margin-top:20px;padding:0 22px;border-radius:99px;background:#fff;color:var(--navy);font-size:16px;font-weight:650}
+.door-harvard .door-go{color:#841f0f}
+
+/* Coaches */
+.h-coach-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,48px);margin:44px 0 24px}
+.h-coach{display:grid;grid-template-columns:minmax(0,.85fr) 1fr;gap:clamp(18px,2vw,28px);align-items:center}
+.h-coach img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%;border-radius:24px}
+.h-coach h3{font-size:27px;font-weight:740}
+.h-coach small{display:block;margin-top:2px;color:var(--orange-deep);font-size:17px;font-weight:600;letter-spacing:0}
+.h-coach ul{margin-top:14px}
+.h-coach li{padding:10px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.5}
+
+/* Boston */
+.h-stage{background:var(--tint)}
+.h-stage>img{width:100%;height:min(76vh,720px);object-fit:cover;object-position:50% 74%}
+.h-stage .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,88px);align-items:start;padding:clamp(48px,6vw,80px) 0 clamp(72px,9vw,120px)}
+.h-stage h2{font-size:clamp(30px,4vw,50px)}
+.h-stage-copy p{margin:18px 0 10px;font-size:18px}
+.h-students{display:grid;gap:14px}
+.h-students a{display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:center;padding:12px;border-radius:24px;background:#fff;text-decoration:none;transition:transform .4s var(--ease),box-shadow .4s}
+.h-students a:hover{transform:translateY(-3px);box-shadow:0 18px 36px -18px rgba(2,40,96,.35)}
+.h-students img{width:100%;border-radius:14px}
+.h-students a>span>*{display:block}
+.h-students strong{color:var(--navy);font-size:19px}
+.h-students a>span>span{font-size:15.5px;line-height:1.45}
+.h-students b{margin-top:6px;color:var(--orange-deep);font-size:15.5px;font-weight:650}
+
+/* Closing card */
+.h-start{padding:clamp(72px,9vw,120px) 0}
+.h-start-card{display:grid;grid-template-columns:1.3fr 1fr;overflow:hidden;border-radius:36px;background:#ffe8d9}
+.h-start-card>div{align-self:center;padding:clamp(32px,5vw,72px)}
+.h-start-card h2{font-size:clamp(32px,4.2vw,54px)}
+.h-start-card h2 em{display:block}
+.h-start-card p{margin:18px 0 28px;color:#4b4a55;font-size:18px}
+.h-start-card .actions{justify-content:flex-start}
+.h-start-card img{width:100%;height:100%;max-height:520px;object-fit:cover;object-position:50% 30%}
+
+@media (hover:hover) and (min-width:901px){
+  .door:hover,.door:focus-visible{flex-grow:1.25}
+  .door:hover video,.door:hover>img{transform:scale(1.04)}
+}
+@media (max-width:1100px){
+  .h-coach{grid-template-columns:minmax(0,1fr);align-content:start}
+}
+@media (max-width:900px){
+  .h-hero .wrap,.h-cur-head,.h-stage .wrap,.h-start-card{grid-template-columns:minmax(0,1fr)}
+  .h-hero .wrap{padding:44px 0 60px}
+  .h-bubble-a{left:-6px}.h-bubble-b{right:-6px}
+  .doors{flex-direction:column}
+  .door{min-height:440px}
+  .door-harvard{min-height:520px}
+  .door-harvard>img{height:54%!important;object-position:50% 90%}
+  .door-harvard::after{background:linear-gradient(to top,#3a0c05 46%,rgba(58,12,5,0) 58%)}
+  .h-stage>img{height:auto;aspect-ratio:4/3}
+  .h-start-card img{height:300px}
+}
+@media (max-width:600px){
+  .h-hero .actions .btn{flex:1;padding:0 16px}
+  .h-proof dl{grid-template-columns:minmax(0,1fr);gap:0;padding-top:8px}
+  .h-proof div{display:grid;grid-template-columns:120px 1fr;gap:12px;align-items:center;padding:14px 0}
+  .h-proof div+div{border-top:1px solid var(--line)}
+  .h-proof dd{order:-1}
+  .h-proof dt{margin:0;font-size:16px}
+  .h-cur ol{display:block;margin-top:36px}
+  .h-cur li{grid-template-columns:48px 1fr;padding:16px 0}
+  .h-coach-grid{grid-template-columns:minmax(0,1fr)}
+  .h-coach img{aspect-ratio:1/1}
+  .h-students a{grid-template-columns:112px 1fr;gap:14px}
+  .h-start-card .btn{width:100%}
+}

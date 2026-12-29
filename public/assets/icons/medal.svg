@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="-51.5 -51.5 1127.0 1127.0">
+  <g fill="none" stroke="black" stroke-width="45" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 320.154,12.011 C 314.577,6.995 307.759,4.573 246.704,4.302" data-line="nan"  stroke-width="45.0"/>
+    <path d="M 719.817,4.233 C 712.515,6.05 705.024,11.843 655.152,81.819" data-line="nan"  stroke-width="45.0"/>
+    <circle cx="512.3952897991142" cy="715.8610607926961" r="304.8333323862041" data-line="0.0"  stroke-width="45.0"/>
+    <path d="M 887.074,4.0 L 591.302,422.151" data-line="3.0"  stroke-width="45.0"/>
+    <path d="M 433.397,421.897 L 136.926,4.225" data-line="4.0"  stroke-width="45.0"/>
+    <path d="M 559.177,650.417 L 513.301,526.744" data-line="11.0"  stroke-width="45.0"/>
+    <path d="M 559.177,650.417 L 563.66,653.671" data-line="12.0"  stroke-width="45.0"/>
+    <path d="M 563.66,653.671 L 694.642,656.872" data-line="13.0"  stroke-width="45.0"/>
+    <path d="M 694.642,656.872 L 586.67,747.011" data-line="14.0"  stroke-width="45.0"/>
+    <path d="M 512.383,283.68 L 320.154,12.011" data-line="14.0"  stroke-width="45.0"/>
+    <path d="M 627.595,880.365 L 586.67,747.011" data-line="15.0"  stroke-width="45.0"/>
+    <path d="M 627.595,880.365 L 513.065,802.201" data-line="16.0"  stroke-width="45.0"/>
+    <path d="M 246.704,4.302 L 136.926,4.225" data-line="16.0"  stroke-width="45.0"/>
+    <path d="M 887.074,4.0 L 719.817,4.233" data-line="17.0"  stroke-width="45.0"/>
+    <path d="M 513.065,802.201 L 398.196,879.7" data-line="17.0"  stroke-width="45.0"/>
+    <path d="M 435.853,750.394 L 333.859,657.269" data-line="18.0"  stroke-width="45.0"/>
+    <path d="M 435.853,750.394 L 398.196,879.7" data-line="19.0"  stroke-width="45.0"/>
+    <path d="M 655.152,81.819 L 512.383,283.68" data-line="19.0"  stroke-width="45.0"/>
+    <path d="M 465.926,655.726 L 333.859,657.269" data-line="20.0"  stroke-width="45.0"/>
+    <path d="M 513.301,526.744 L 465.926,655.726" data-line="21.0"  stroke-width="45.0"/>
+  </g>
+</svg>
