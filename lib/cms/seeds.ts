@@ -130,13 +130,13 @@ const guidePage: PageDoc = {
   title: "Tournament Guide", slug: `${hv}/tournament-guide`, description: hvAbout,
   sections: [
     section([b("hero", {
-      style: "title", title: "Tournament Guide", lead: "January 30–31, 2027",
+      style: "title", logo: { src: "/assets/harvard/logo/hcdu-korean-nationals.png", alt: "", w: 799, h: 487 }, title: "Tournament Guide", lead: "January 30–31, 2027",
       text: "<p>HCDU South Korea Nationals | Winter Edition | Online / Zoom | WSDC Format</p>",
       buttons: [register, { label: "Korea Nationals", link: "page:nationals", style: "line" }],
     })]),
     section([b("guide", {
       intro: "This guide is based on the World Schools Debating Championships (WSDC) Tournament Committee and Debate Rules, modified for HCDU South Korea Nationals as noted throughout.",
-      chapters: guide.map((c) => ({ title: esc(c.title), sections: c.sections.map((s) => ({ title: esc(s.title), html: s.blocks.map(guideHtml).join("") })) })),
+      chapters: guide.map((c) => ({ title: esc(c.title), sections: c.sections.map((s) => ({ title: esc(s.title), html: s.blocks.map(guideHtml).join("").replace("tournament webpage", '<a href="page:register">tournament webpage</a>') })) })),
       closing: esc(guideClosing),
     })], { joined: true, space: "none" }),
   ],

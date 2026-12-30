@@ -72,7 +72,7 @@ export const guide: Chapter[] = [
               "Registration deadline: January 10, 2027 (late registration: January 11–20, 2027).",
               "Refunds are not available after January 10, 2027.",
               "Successfully registered students will receive tournament updates, announcements, reminders, and Zoom access information by email.",
-              "Register at the tournament webpage: harvardcollegedebatingunionkorea.com/korea-nationals."
+              "Register at the tournament webpage."
             ]
           }
         ]

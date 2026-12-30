@@ -110,12 +110,17 @@ type Options = {
   refs?: boolean;
 };
 
-/** Long email addresses may break after the @, so they fit on phones. */
+/** Links "Section 3.7", both numbers in "Sections 1.6 and 1.7", and email addresses, which may break after the @ to fit on phones. */
 const linkRefs = (text: string) =>
-  text.split(/(Sections? \d+\.\d+|[\w.]+@[\w.]+\w)/).map((part, i) => {
+  text.split(/(Sections? \d+\.\d+(?: and \d+\.\d+)?|[\w.]+@[\w.]+\w)/).map((part, i) => {
     if (i % 2 === 0) return part;
-    const no = part.match(/\d+\.\d+/)?.[0];
-    return <a key={i} href={no ? `#s${no.replace(".", "-")}` : `mailto:${part}`}>{no ? part : <>{part.split("@")[0]}@<wbr />{part.split("@")[1]}</>}</a>;
+    if (part.includes("@")) {
+      const [name, host] = part.split("@");
+      return <a key={i} href={`mailto:${part}`}>{name}@<wbr />{host}</a>;
+    }
+    return part.split(" and ").map((ref, j) => (
+      <Fragment key={`${i}-${j}`}>{j > 0 && " and "}<a href={`#s${ref.replace(/^\D+/, "").replace(".", "-")}`}>{ref}</a></Fragment>
+    ));
   });
 
 /** Formatted text as page content. */
