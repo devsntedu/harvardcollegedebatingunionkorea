@@ -3,7 +3,7 @@
  * Company details match the policy on SNT's English site. When the wording changes,
  * update `privacyVersion`: it is saved with every registration to show what was agreed to.
  */
-export const privacyVersion = "2026-12-22";
+export const privacyVersion = "2026-12-30";
 
 export type Text = { en: string; ko: string };
 export type PrivacyRow = { label: Text; text: Text };
@@ -50,20 +50,22 @@ export const privacySections: PrivacySection[] = [
   {
     title: { en: "Storage and service providers", ko: "보관 및 처리 위탁" },
     body: [
-      { en: "Supabase stores the registration database in Seoul, South Korea.", ko: "Supabase: 등록 데이터베이스 보관 (대한민국 서울)" },
-      { en: "Google LLC receives and stores a copy of each registration through Google Forms and Google Sheets.", ko: "Google LLC: Google Forms 및 Google Sheets를 통한 등록 정보 접수 및 보관" },
+      {
+        en: "Registrations are kept internally by the Company, and only staff who need them can open them. The Company uses cloud service providers to receive and store them.",
+        ko: "등록 정보는 회사가 내부적으로 보관·관리하며, 업무상 필요한 담당자만 열람할 수 있습니다. 회사는 등록 정보의 접수와 보관을 위해 클라우드 서비스 제공업체를 이용합니다.",
+      },
     ],
   },
   {
     title: { en: "Transfer outside Korea", ko: "개인정보의 국외 이전" },
     body: [
       {
-        en: "All the information listed above is sent to Google LLC over an encrypted connection when the form is submitted, to receive and manage registrations. Google may store it in the United States and other countries where it has data centers, for the period stated above.",
-        ko: "위 수집 항목 전체는 등록 양식을 제출할 때 암호화된 통신으로 Google LLC에 전송되며, 등록 접수 및 관리를 위해 사용됩니다. Google은 미국 및 데이터 센터가 있는 다른 국가에 위 보유 기간 동안 정보를 보관할 수 있습니다.",
+        en: "When the form is submitted, all the information listed above is also sent over an encrypted connection to a cloud service provider outside Korea, to receive and manage registrations. It may be stored in the United States and other countries where the provider has data centers, for the period stated above.",
+        ko: "위 수집 항목 전체는 등록 양식을 제출할 때 암호화된 통신으로 국외 클라우드 서비스 제공업체에도 전송되며, 등록 접수 및 관리를 위해 사용됩니다. 정보는 미국 및 해당 업체의 데이터 센터가 있는 다른 국가에 위 보유 기간 동안 보관될 수 있습니다.",
       },
       {
-        en: "Google can be contacted at https://support.google.com/policies/contact/general_privacy_form. If you do not want this transfer, do not submit the form and call 02-508-0586 to ask about another way to register.",
-        ko: "Google 문의: https://support.google.com/policies/contact/general_privacy_form. 국외 이전을 원하지 않으면 양식을 제출하지 말고 02-508-0586으로 다른 등록 방법을 문의해 주세요.",
+        en: "To ask which provider is used, or if you do not want this transfer, call 02-508-0583 before submitting the form. We can tell you about another way to register.",
+        ko: "이용 중인 업체가 궁금하거나 국외 이전을 원하지 않으면 양식을 제출하기 전에 02-508-0583으로 문의해 주세요. 다른 등록 방법을 안내해 드립니다.",
       },
     ],
   },
@@ -98,8 +100,8 @@ export const privacySections: PrivacySection[] = [
     title: { en: "Your rights", ko: "정보주체의 권리" },
     body: [
       {
-        en: "You can ask to see, correct or delete your information, ask us to stop using it, or withdraw your consent, by calling 02-508-0586.",
-        ko: "개인정보의 열람, 정정, 삭제, 처리정지 및 동의 철회를 02-508-0586으로 요청할 수 있습니다.",
+        en: "You can ask to see, correct or delete your information, ask us to stop using it, or withdraw your consent, by calling 02-508-0583.",
+        ko: "개인정보의 열람, 정정, 삭제, 처리정지 및 동의 철회를 02-508-0583으로 요청할 수 있습니다.",
       },
     ],
   },
@@ -116,8 +118,8 @@ export const privacySections: PrivacySection[] = [
     title: { en: "Privacy officer", ko: "개인정보 보호책임자" },
     body: [
       {
-        en: "이지영 (Representative), 02-508-0586. 201, 2F, 21 Samseong-ro 62-gil, Gangnam-gu, Seoul.",
-        ko: "대표자 이지영, 02-508-0586. 서울특별시 강남구 삼성로62길 21, 2층 201호(대치동).",
+        en: "이지영 (Representative), 02-508-0583. 201, 2F, 21 Samseong-ro 62-gil, Gangnam-gu, Seoul.",
+        ko: "대표자 이지영, 02-508-0583. 서울특별시 강남구 삼성로62길 21, 2층 201호(대치동).",
       },
       {
         en: "You can also contact the Privacy Invasion Reporting Center (118) or the Personal Information Dispute Mediation Committee (1833-6972).",

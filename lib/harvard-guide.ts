@@ -37,8 +37,9 @@ export const guide: Chapter[] = [
           {
             type: "ul",
             items: [
-              "Senior Division — ages 12–18 as of the tournament date; standard WSDC format, 8-minute substantive speeches, 4-minute reply speeches. Elimination rounds are split into Open and U14 categories.",
-              "Junior Division — ages 9–12 as of the tournament date; modified WSDC format, 4-minute substantive speeches, 3-minute reply speeches, with the option of a dedicated reply speaker. Elimination rounds are split into Open and U10 categories."
+              "Senior Division — ages 12–18 as of the tournament date; standard WSDC format, 8-minute substantive speeches, 4-minute reply speeches. Teams consist of 3–5 members following the standard WSDC format: all registered members (up to 5) may take part in preparation, but only three members speak in each round. Elimination rounds are split into Open and U14 categories.",
+              "Junior Division — ages 9–12 as of the tournament date; modified WSDC format, 4-minute substantive speeches, 3-minute reply speeches, with the option of a dedicated reply speaker; teams consist of 3–4 members (three speakers plus an optional dedicated reply speaker, for a maximum of 4). Elimination rounds are split into Open and U10 categories.",
+              "The U14 and U10 categories are provisional: the under-age cutoff in each division may change depending on the final age list of participants, as it is determined by the size of the break pool."
             ]
           }
         ]
@@ -52,7 +53,7 @@ export const guide: Chapter[] = [
             items: [
               "Students must meet the division age requirement (Junior: ages 9–12; Senior: ages 12–18, as of the tournament date).",
               "Students must be Korean nationals or currently enrolled in a school based in South Korea.",
-              "Foreign students are welcome to participate; however, eligibility for invitational selection (see Section 1.4) may be limited."
+              "Foreign students are welcome to participate; however, eligibility for invitational selection (see Section 1.5) may be limited."
             ]
           }
         ]
@@ -68,9 +69,8 @@ export const guide: Chapter[] = [
           {
             type: "ul",
             items: [
-              "Regular registration: until January 10, 2027.",
-              "Late registration: January 11–20, 2027.",
-              "Refunds will not be available after January 10, 2027.",
+              "Registration deadline: January 10, 2027 (late registration: January 11–20, 2027).",
+              "Refunds are not available after January 10, 2027.",
               "Successfully registered students will receive tournament updates, announcements, reminders, and Zoom access information by email.",
               "Register at the tournament webpage: harvardcollegedebatingunionkorea.com/korea-nationals."
             ]
@@ -86,7 +86,7 @@ export const guide: Chapter[] = [
             items: [
               "Fair, high-quality competition with a vetted judging panel.",
               "Official certification of participation and achievement.",
-              "Top students receive exclusive invitations to the Boston Camp and the Harvard College World Schools Invitational 2027."
+              "Top Senior Division students in the Open category receive exclusive invitations to the Boston Camp and the Harvard College World Schools Invitational 2027 (April 14–16, 2027). Junior Division students and the U-categories (U10 and U14) are not eligible for the invitation."
             ]
           }
         ]
@@ -381,7 +381,7 @@ export const guide: Chapter[] = [
               "Three substantive speeches per team of 8 minutes each.",
               "One reply speech per team of 4 minutes, delivered by the team's 1st or 2nd speaker only.",
               "POIs permitted between the 1st and 7th minute of each substantive speech.",
-              "Elimination rounds are split into Open and U14 categories."
+              "Teams consist of 3–5 members following the standard WSDC format: all registered members (up to 5) may take part in preparation, but only three members speak in each round. Elimination rounds are split into Open and U14 categories."
             ]
           }
         ]
@@ -459,8 +459,8 @@ export const guide: Chapter[] = [
               ],
               [
                 "Team size",
-                "3 speakers (+ reserves)",
-                "3 speakers + 1 dedicated reply speaker (+ reserves)"
+                "3–5 members (3 speak in each round, per standard WSDC rules)",
+                "3–4 members (3 speakers + 1 optional dedicated reply speaker)"
               ],
               [
                 "Motion types",
@@ -486,7 +486,7 @@ export const guide: Chapter[] = [
             items: [
               "Each division competes in five preliminary rounds across Day 1 (Rounds 1–4) and the morning of Day 2 (Round 5), comprising a mix of prepared and impromptu motions. Results for Round 4 are unreleased until the break announcement.",
               "Team ranking after preliminaries is determined first by number of wins, then by total ballots received, then by total speaker points (in accordance with standard WSDC tie-break convention).",
-              "Top teams from the preliminary rounds advance to elimination rounds, split into Open and category-specific brackets (U14 for Senior, U10 for Junior) as announced at the Day 2 Break Announcement.",
+              "Top teams from the preliminary rounds advance to elimination rounds, split into Open and category-specific brackets (U14 for Senior, U10 for Junior) as announced at the Day 2 Break Announcement. Because these cutoffs depend on the size of the break pool, they may change based on the final age list of participants in each division.",
               "Three elimination rounds are held on Day 2, culminating in the Awarding Ceremony. Motions for elimination rounds are impromptu unless otherwise announced.",
               "Elimination rounds are judged by odd-numbered panels (typically 3 or 5 judges) to avoid split decisions."
             ]

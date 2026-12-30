@@ -88,7 +88,7 @@ const nationals: PageDoc = {
     section([
       b("imagetext", {
         ratio: "1 / 1", images: [{ image: photo("nationals/speaker", "A speaker addressing the room beside a whiteboard", "50% 30%") }],
-        html: `<h2>Who can participate?</h2>${ul("Students who meet the division age requirements <strong>(Junior: ages 9–12 / Senior: ages 12–18, as of the tournament date).</strong>", "Students who are Korean nationals or are currently enrolled in a school based in South Korea.", "Foreign students are welcome to participate; however, eligibility for invitational selection may be limited.")}`,
+        html: `<h2>Who can participate?</h2>${ul("Students who meet the division age requirements <strong>(Junior: ages 9–12 / Senior: ages 12–18, as of the tournament date).</strong>", "Students who are Korean nationals or are currently enrolled in a school based in South Korea.", "Foreign students are welcome to participate; however, eligibility for invitational selection may be limited.", "Teams have 3–4 members in the Junior Division and 3–5 members in the Senior Division.")}`,
         box: "<p>There will be two elimination round categories for each division.</p>",
         facts: [{ label: "Junior Ages 9–12", text: "Open and U10*" }, { label: "Senior Ages 12–18", text: "Open and U14*" }],
         fine: "*Under categories may change based on the final participant age list and break pool size.",
@@ -96,7 +96,7 @@ const nationals: PageDoc = {
       b("imagetext", {
         side: "right", ratio: "1 / 1", images: [{ image: photo("nationals/debater", "A debater listening closely during a round", "30% 30%") }],
         html: `<h2>What are the benefits?</h2>${ul("Fair, high-quality competition with a vetted judging panel.", "Official certification of participation and achievement.")}`,
-        box: "<p><strong>Top students receive exclusive invitations to the Boston Camp and Harvard College World Schools Invitational 2027 (April 14–16, 2027, Boston).</strong></p>",
+        box: "<p><strong>Top Senior Division (Open) students receive exclusive invitations to the Boston Camp and Harvard College World Schools Invitational 2027 (April 14–16, 2027, Boston).</strong></p><p>Junior Division and U-category (U10 and U14) students are not eligible for the invitation.</p>",
       }),
     ], { joined: true }),
     section([
@@ -173,7 +173,7 @@ const experience = (title: string, words: string, ratio: string, images: Props[]
   b("imagetext", { side: right ? "right" : "left", ratio, images, html: `<h2>${title}</h2><p>${words}</p>` });
 
 const hwcsi: PageDoc = {
-  title: "HWCSI", slug: `${hv}/hwcsi`, description: hvAbout,
+  title: "HCWSI", slug: `${hv}/hwcsi`, description: hvAbout,
   sections: [
     section([b("hero", {
       style: "title", title: "Harvard College World Schools Invitational", lead: "April 14–16, 2027", text: "<p>60–90+ teams worldwide</p>",
@@ -188,10 +188,10 @@ const hwcsi: PageDoc = {
       b("cards", { style: "plain", cols: "3", items: [
         { title: "One of the world's most prestigious World Schools tournaments" },
         { title: "Korea's partner SNT selects only qualifier-based top performers" },
-        { title: "April 2026: 15 Korean students joined a Boston camp with HCDU debaters, alumni &amp; coaches" },
+        { title: "April 2026: 15 Korean students (5 teams) joined a Boston camp with HCDU debaters, alumni &amp; coaches" },
       ] }),
     ], { joined: true }),
-    section([[text("<h2>Boston Camp and HCWSCI Tournament Schedule</h2>")], [
+    section([[text("<h2>Boston Camp and HCWSI Tournament Schedule</h2>")], [
       b("steps", { style: "days", items: itinerary.map(([date, title, t]) => ({ date, title, text: t })) }),
     ]], { layout: "wide-right", tone: "tint" }),
     section([
@@ -225,7 +225,7 @@ export const seeds: Seed[] = [
   { key: "register", kind: "page", doc: registerPage },
   { key: "menu-harvard", kind: "menu", doc: {
     title: "Harvard menu", name: "HCDU Korea",
-    items: [item("Korea Nationals", "page:nationals"), item("Tournament Guide", "page:guide"), item("Gallery and Archives", "page:gallery"), item("HWCSI", "page:hwcsi")],
+    items: [item("Korea Nationals", "page:nationals"), item("Tournament Guide", "page:guide"), item("Gallery and Archives", "page:gallery"), item("HCWSI", "page:hwcsi")],
     cta: item("Register Now", "page:register"),
     footer: [
       item("☎ 디베이트: 02-508-0583", "tel:025080583"), item("@hcdu_korea_nationals", links.harvardInstagram),

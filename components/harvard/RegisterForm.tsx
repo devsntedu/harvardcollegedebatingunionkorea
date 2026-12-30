@@ -76,7 +76,7 @@ export default function RegisterForm() {
             ))}
           </div>
         </fieldset>
-        <ChoiceField name="teams" label="Number of Teams" options={teamCounts} hint="Each team slot represents # of team/s. The final registration fee will vary depending on the number of speakers registered per team." />
+        <ChoiceField name="teams" label="Number of Teams" options={teamCounts} hint="Each slot is one team (Junior: 3–4 members, Senior: 3–5 members). The final registration fee will vary depending on the number of speakers registered per team." />
       </section>
 
       <section>
@@ -123,7 +123,7 @@ export default function RegisterForm() {
           ))}
         </dl>
         <p className="reg-lead">
-          Registrations are also stored with Google, outside Korea. <span lang="ko">등록 정보는 국외의 Google에도 보관됩니다.</span>{" "}
+          Registrations are kept internally by the Company. Some of the cloud services we use store data outside Korea. <span lang="ko">등록 정보는 회사가 내부적으로 관리하며, 이용 중인 일부 클라우드 서비스는 국외에 정보를 보관합니다.</span>{" "}
           <Link href={routes.privacy} target="_blank">Full privacy notice (전문 보기)</Link>
         </p>
         <label className="reg-check">
