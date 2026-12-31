@@ -21,11 +21,11 @@ const searched = (r: Registration) => [r.contact_name, r.email, r.mobile, r.mess
 const cells: [string, (r: Registration, tools: Tools) => ReactNode][] = [
   ["Contact", (r, { t }) => <><strong>{r.contact_name}</strong><a href={`mailto:${r.email}`}>{r.email}</a><Phone number={r.mobile} />{r.messenger && <span>{t("Kakao/WhatsApp: {0}", r.messenger)}</span>}</>],
   ["Student", (r) => <><strong>{r.student_representative}</strong><span>{[r.school, r.grade].filter(Boolean).join(", ")}</span><span>{r.relationship}</span></>],
-  ["Registration", (r, { t }) => <><strong>{r.division === "junior" ? "Junior" : "Senior"}</strong><span>{t("Teams: {0}", r.teams)}</span></>],
+  ["Registration", (r, { t }) => <><strong>{r.division === "junior" ? "Junior" : "Senior"}</strong><span>{t("Team members: {0}", r.teams)}</span></>],
 ];
 /** Columns in the Excel file, between the status and the notes. */
 const excel: [string, (r: Registration, tools: Tools) => string][] = [
-  ["Event", (r) => r.event], ["Division", (r) => r.division], ["Teams", (r) => r.teams], ["Contact", (r) => r.contact_name], ["Email", (r) => r.email],
+  ["Event", (r) => r.event], ["Division", (r) => r.division], ["Team members", (r) => r.teams], ["Contact", (r) => r.contact_name], ["Email", (r) => r.email],
   ["Mobile", (r) => r.mobile], ["KakaoTalk / WhatsApp", (r) => r.messenger ?? ""], ["Student", (r) => r.student_representative],
   ["School", (r) => r.school ?? ""], ["Grade", (r) => r.grade ?? ""], ["Relationship", (r) => r.relationship],
 ];

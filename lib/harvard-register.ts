@@ -16,7 +16,8 @@ export const divisions = [
   { id: "junior", value: "Junior Division | Ages 9–12 Years Old", label: "Junior Division", ages: "Ages 9–12 Years Old" },
   { id: "senior", value: "Senior Division | Ages 12-18 Years Old", label: "Senior Division", ages: "Ages 12–18 Years Old" },
 ];
-export const teamCounts = ["1", "2", "3", "4", "5"];
+/** Members per team. Saved under the older name `teams`, which held the number of teams until 2026-12-31. */
+export const teamSizes = ["3", "4", "5"];
 /** Korean school grades, with the everyday Korean short names. */
 export const grades = [
   "Grade 1 (초1)", "Grade 2 (초2)", "Grade 3 (초3)", "Grade 4 (초4)", "Grade 5 (초5)", "Grade 6 (초6)",
@@ -36,7 +37,7 @@ type Field = { entry: string; choices?: string[]; allowOther?: boolean; optional
 
 export const fields: Record<FieldName, Field> = {
   division: { entry: "entry.1295352978", choices: divisions.map((d) => d.value) },
-  teams: { entry: "entry.1171974133", choices: teamCounts, allowOther: true },
+  teams: { entry: "entry.1171974133", choices: teamSizes },
   contactName: { entry: "entry.1258587486" },
   email: { entry: "entry.2028279759" },
   student: { entry: "entry.1084694132" },

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { useRegistration } from "@/components/useRegistration";
 import { register } from "./register-action";
-import { acknowledgment, divisions, grades, OTHER, relationships, teamCounts, type FieldName } from "@/lib/harvard-register";
+import { acknowledgment, divisions, grades, OTHER, relationships, teamSizes, type FieldName } from "@/lib/harvard-register";
 import { privacySummary } from "@/lib/harvard-privacy";
 import { links } from "@/lib/links";
 import { routes } from "@/lib/routes";
@@ -25,15 +25,15 @@ function TextField({ name, label, hint, type = "text", autoComplete, optional }:
   );
 }
 
-/** Pill choices plus "Other", which opens a text box. */
-function ChoiceField({ name, label, hint, options }: { name: FieldName; label: string; hint?: string; options: string[] }) {
+/** Pill choices. `allowOther` adds "Other", which opens a text box. */
+function ChoiceField({ name, label, hint, options, allowOther }: { name: FieldName; label: string; hint?: string; options: string[]; allowOther?: boolean }) {
   const [value, setValue] = useState("");
   return (
     <fieldset className="reg-field">
       <legend>{label}<Required /></legend>
       {hint && <p>{hint}</p>}
       <div className="reg-pills">
-        {[...options, OTHER].map((option) => (
+        {(allowOther ? [...options, OTHER] : options).map((option) => (
           <label key={option}>
             <input type="radio" name={name} value={option} checked={value === option} onChange={() => setValue(option)} required />
             <span>{option === OTHER ? "Other" : option}</span>
@@ -76,7 +76,7 @@ export default function RegisterForm() {
             ))}
           </div>
         </fieldset>
-        <ChoiceField name="teams" label="Number of Teams" options={teamCounts} hint="Each slot is one team (Junior: 3–4 members, Senior: 3–5 members). The final registration fee will vary depending on the number of speakers registered per team." />
+        <ChoiceField name="teams" label="Number of Team Members" options={teamSizes} hint="Junior: 3–4 members, Senior: 3–5 members. The final registration fee will vary depending on the number of speakers registered." />
       </section>
 
       <section>
@@ -99,7 +99,7 @@ export default function RegisterForm() {
             </select>
           </div>
         </div>
-        <ChoiceField name="relationship" label="Relationship to Registering Team/s" options={relationships} />
+        <ChoiceField name="relationship" label="Relationship to Registering Team/s" options={relationships} allowOther />
       </section>
 
       <section>

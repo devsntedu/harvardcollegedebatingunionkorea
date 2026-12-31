@@ -3,7 +3,7 @@
  * Company details match the policy on SNT's English site. When the wording changes,
  * update `privacyVersion`: it is saved with every registration to show what was agreed to.
  */
-export const privacyVersion = "2026-12-30";
+export const privacyVersion = "2026-12-31";
 
 export type Text = { en: string; ko: string };
 export type PrivacyRow = { label: Text; text: Text };
@@ -26,8 +26,8 @@ export const privacySummary: PrivacyRow[] = [
   {
     label: { en: "Information", ko: "수집 항목" },
     text: {
-      en: "Primary contact’s name, email, mobile number and relationship to the team; student representative’s name, school and grade; division and number of teams. Optional: KakaoTalk ID or WhatsApp information",
-      ko: "담당자 이름, 이메일, 휴대전화 번호, 팀과의 관계, 학생 대표 이름·학교·학년, 참가 부문, 팀 수. 선택: 카카오톡 ID 또는 WhatsApp 정보",
+      en: "Primary contact’s name, email, mobile number and relationship to the team; student representative’s name, school and grade; division and number of team members. Optional: KakaoTalk ID or WhatsApp information",
+      ko: "담당자 이름, 이메일, 휴대전화 번호, 팀과의 관계, 학생 대표 이름·학교·학년, 참가 부문, 팀원 수. 선택: 카카오톡 ID 또는 WhatsApp 정보",
     },
   },
   {
